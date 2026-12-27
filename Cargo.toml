@@ -1,0 +1,18 @@
+[package]
+name = "bijibot-rsedition"
+version = "1.1.0"
+edition = "2024"
+description = "Multi-device WhatsApp bot (BijiBot) rewritten in Rust with whatsapp-rust"
+
+[dependencies]
+whatsapp-rust = "0.9"
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "process", "fs", "time", "sync", "signal"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+dotenvy = "0.15"
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls"] }
+qrcode = "0.14"
+regex = "1"
+tempfile = "3"
+url = "2"
+anyhow = "1"
