@@ -2,6 +2,8 @@
 
 Rewrite penuh dari [`biji-bot`](https://github.com/Adhi7dawg/biji-bot) ke Rust menggunakan [`whatsapp-rust`](https://github.com/oxidezap/whatsapp-rust) (`v0.9`).
 
+Bahasa: [Indonesia](README-ID.md) | **English**
+
 ## Fitur
 
 - Auth multi-device via **QR terminal** atau **pairing code** (`BOT_PHONE`).
